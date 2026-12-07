@@ -1,6 +1,17 @@
-# Playwright + TypeScript Starter
+# Playwright + TypeScript Test Automation Framework
 
-A test automation framework for UI and API testing, built with [Playwright](https://playwright.dev) and TypeScript using the **Page Object Model**.
+[![Playwright Tests](https://github.com/imartalog/playwright-ts-starter/actions/workflows/playwright.yml/badge.svg)](https://github.com/imartalog/playwright-ts-starter/actions/workflows/playwright.yml)
+
+End-to-end and API test automation framework built with [Playwright](https://playwright.dev) and TypeScript, using the **Page Object Model**, custom fixtures, data-driven tests and CI on GitHub Actions.
+
+**Highlights**
+- 50+ automated tests across Chromium, Firefox, WebKit and mobile Chrome
+- E-commerce flows: login, cart, sorting, checkout with price validation (subtotal + tax = total)
+- REST API tests: GET / POST / PATCH / DELETE, status codes, schema checks
+- Smoke tagging (`@smoke`), retries, screenshots, video and trace on failure
+- Runs automatically on every push via GitHub Actions
+
+**Author:** Irina Martalog — Senior QA Engineer
 
 - **UI tests** → [Sauce Demo](https://www.saucedemo.com) (an e-commerce practice site: login, cart, checkout)
 - **API tests** → [JSONPlaceholder](https://jsonplaceholder.typicode.com) (a free fake REST API)
